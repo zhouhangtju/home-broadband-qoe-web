@@ -1,0 +1,72 @@
+html,
+body {
+	padding: 0;
+	margin: 0;
+	height: 100%;
+	width: 100%;
+}
+
+html {
+	font-family: sans-serif;//'PingFang SC', 'Microsoft YaHei', '微软雅黑', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+#app {
+	height: 100%;
+	width: 100%;
+	position: relative;
+}
+
+.box-100 {
+	width: 100%;
+	height: 100%;
+	position: relative;
+}
+
+div {
+	box-sizing: border-box;
+}
+
+.over-ellipsis {
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+}
+
+.scroll-box {
+	.el-scrollbar {
+		height: 100%;
+
+		.el-scrollbar__wrap {
+			overflow-x: hidden;
+		}
+	}
+}
+
+.my-scroll::-webkit-scrollbar {
+	width: 6px;
+	height: 6px;
+	background-color: transparent;
+}
+.my-scroll::-webkit-scrollbar-track {
+	border-radius: 6px;
+	background-color: transparent;
+}
+.my-scroll::-webkit-scrollbar-thumb {
+	border-radius: 6px;
+	background-color: transparent;
+}
+.my-scroll::-webkit-scrollbar-corner {
+	background: transparent;
+}
+.my-scroll:hover::-webkit-scrollbar-thumb {
+	border-radius: 6px;
+	background-color: rgba(144, 147, 153, 0.5);
+}
+.my-scroll.map-scroll-back-color:hover::-webkit-scrollbar-thumb {
+	border-radius: 6px;
+	background-color: #666;
+}
+.my-scroll.my-scroll-theme:hover::-webkit-scrollbar-thumb {
+	border-radius: 6px;
+	background-color: #1890ff;
+}
